@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.2
+Date: 2026-12-16
+  Changes:
+    - Align the in-game author with the Factorio Portal owner.
+    - Include original attribution in the release archive.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.1
 Date: 2026-10-27
   Changes:

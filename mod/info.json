@@ -1,10 +1,10 @@
 {
   "name": "stone-bricks-cool-py-compat",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "title": "Stone Bricks Cool - pY Compatibility",
-  "author": "Local compatibility fork; original by Indzasa",
+  "author": "retraut",
   "homepage": "",
-  "description": "Hot, warmer and warm stone bricks cool down to their colder version, up to regular stone bricks.",
+  "description": "Hot, warmer and warm stone bricks cool down to their colder version, up to regular stone bricks. Compatibility fork of Stone Bricks Cool by Indzasa.",
   "factorio_version": "2.1",
   "dependencies": [
     "base >= 2.1.0",
