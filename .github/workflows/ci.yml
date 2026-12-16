@@ -25,9 +25,28 @@ jobs:
           name: factorio-mod
           path: dist/*.zip
           if-no-files-found: error
+  artifact-check:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: factorio-mod
+          path: dist
+      - name: Verify downloaded archive
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import zipfile
+          files = list(Path("dist").glob("*.zip"))
+          assert len(files) == 1, files
+          with zipfile.ZipFile(files[0]) as archive:
+              assert archive.testzip() is None
+              assert any(n.endswith("/info.json") for n in archive.namelist())
+          PYCODE
   release:
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: validate
+    needs: artifact-check
     runs-on: ubuntu-latest
     permissions:
       contents: write
