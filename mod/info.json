@@ -1,0 +1,21 @@
+{
+  "name": "stone-bricks-cool-py-compat",
+  "version": "1.0.1",
+  "title": "Stone Bricks Cool - pY Compatibility",
+  "author": "Local compatibility fork; original by Indzasa",
+  "homepage": "",
+  "description": "Hot, warmer and warm stone bricks cool down to their colder version, up to regular stone bricks.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0",
+    "pyhardmode",
+    "! stone-bricks-cool"
+  ],
+  "quality_required": false,
+  "rail_bridges_required": false,
+  "space_travel_required": false,
+  "spoiling_required": false,
+  "freezing_required": false,
+  "segmented_units_required": false,
+  "expansion_shaders_required": false
+}
